@@ -1,0 +1,28 @@
+Releases - https://github.com/paliwaljee/iPDF/releases/tag/Released
+
+
+Update full source do change 
+
+istan_* resource names to ipdf_
+IStanPdfApp class name to iPDFApp
+
+Cache-file prefixes (istanpdf_, lo-runtime-) — internal, self-consistent. to Cache-file prefixes (ipdf_, lo-runtime-) — internal, self-consistent.
+
+Package / applicationId vasuki.istanpdf update this to lalit.paliwal.ipdf
+
+App name - iPDF
+Home title - iPDF
+
+Developer & links (text of dev)
+Dev by: Lalit Paliwal — "Crafted with ❤️ in Indore, India" (rendered in the Settings footer, SettingsActivity.java lines 322–333)
+GitHub: https://github.com/paliwaljee/iPDF
+Releases: https://github.com/paliwaljee/iPDF/releases/tag/Released
+Issues: https://github.com/paliwaljee/iPDF/issues
+UPI (India donations): lalitpaliwaljee@ybl (via upi://pay?pa=lalitpaliwaljee@ybl&pn=Lalit_Paliwal&tn=Donation&cu=INR)
+Update feed (self-hosted changelog): https://github.com/paliwaljee/iPDF/releases/tag/Released/changelog.txt
+
+
+Remove those - 
+Missing fonts: code still loads vasuki.ttf / vasuki_bold.ttf from assets/ — these files are absent from the repo (pre-existing) and will crash the app at launch until provided.
+Ko-fi (global donations): https://ko-fi.com/ramakanthgacharya
+Credits: LibreOffice (DOCX engine), PaperKnife (CherryPicks), iLovePDF & Smallpdf (UI inspiration)
